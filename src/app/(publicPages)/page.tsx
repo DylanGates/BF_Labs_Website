@@ -1,4 +1,3 @@
-import ContactSection from "@/sections/ContactSection";
 import CTASection from "@/sections/CTASection";
 import FeaturesSection from "@/sections/FeaturesSection";
 import HeroSection from "@/sections/HeroSection";
@@ -12,7 +11,6 @@ export default function Page() {
             <FeaturesSection />
             <TestimonialSection />
             <PricingSection />
-            <ContactSection />
             <CTASection />
         </>
     );
