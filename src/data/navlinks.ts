@@ -5,4 +5,6 @@ export const navlinks: INavLink[] = [
     { name: "About", href: "/about" },
     { name: "Features", href: "/#features" },
     { name: "Pricing", href: "/pricing" },
+    { name: "FAQ", href: "/faq" },
+    { name: "Contact", href: "/contact" },
 ];
