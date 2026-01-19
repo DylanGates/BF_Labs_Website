@@ -14,7 +14,7 @@ export default function WhyUsSection() {
             icon: <TrendingUp className="size-6" />,
             number: "600%",
             label: "Return on investment",
-            color: "from-pink-400 to-pink-600"
+            color: "from-blue-400 to-blue-600"
         },
         {
             icon: <Download className="size-6" />,
@@ -26,7 +26,7 @@ export default function WhyUsSection() {
             icon: <Star className="size-6" />,
             number: "200+",
             label: "5-star reviews",
-            color: "from-pink-400 to-pink-600"
+            color: "from-blue-400 to-blue-600"
         }
     ];
 
@@ -66,10 +66,10 @@ export default function WhyUsSection() {
                             viewport={{ once: true }}
                             transition={{ delay: 0.3, duration: 0.5 }}
                         >
-                            <button className="px-8 py-3 border-2 border-slate-700 hover:border-pink-600 text-slate-300 hover:text-white rounded-lg font-semibold transition-all">
+                            <button className="px-8 py-3 border-2 border-slate-700 hover:border-blue-600 text-slate-300 hover:text-white rounded-lg font-semibold transition-all">
                                 Demo
                             </button>
-                            <button className="px-8 py-3 bg-pink-600 hover:bg-pink-700 active:scale-95 text-white rounded-lg font-semibold transition-all shadow-lg shadow-pink-900/30">
+                            <button className="px-8 py-3 bg-blue-600 hover:bg-blue-700 active:scale-95 text-white rounded-lg font-semibold transition-all shadow-lg shadow-blue-900/30">
                                 Get started
                             </button>
                         </motion.div>
@@ -86,14 +86,14 @@ export default function WhyUsSection() {
                         {stats.map((stat, index) => (
                             <motion.div
                                 key={index}
-                                className="bg-slate-950/50 border border-slate-800 rounded-2xl p-6 hover:border-pink-600/50 transition-all group"
+                                className="bg-slate-950/50 border border-slate-800 rounded-2xl p-6 hover:border-blue-600/50 transition-all group"
                                 initial={{ y: 40, opacity: 0 }}
                                 whileInView={{ y: 0, opacity: 1 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: 0.3 + index * 0.1, type: "spring", stiffness: 280, damping: 70 }}
                             >
                                 {/* Icon */}
-                                <div className={`size-12 bg-linear-to-br ${stat.color} rounded-xl flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform shadow-lg shadow-pink-900/20`}>
+                                <div className={`size-12 bg-linear-to-br ${stat.color} rounded-xl flex items-center justify-center text-white mb-4 group-hover:scale-110 transition-transform shadow-lg shadow-blue-900/20`}>
                                     {stat.icon}
                                 </div>
 

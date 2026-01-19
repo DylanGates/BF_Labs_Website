@@ -42,7 +42,7 @@ export default function HowItWorksSection() {
                     transition={{ duration: 0.6 }}
                 >
                     <motion.p 
-                        className="text-pink-500 font-semibold mb-3"
+                        className="text-blue-500 font-semibold mb-3"
                         initial={{ y: 20, opacity: 0 }}
                         whileInView={{ y: 0, opacity: 1 }}
                         viewport={{ once: true }}
@@ -73,20 +73,20 @@ export default function HowItWorksSection() {
                 {/* Steps Grid */}
                 <div className="relative">
                     {/* Connection line */}
-                    <div className="hidden lg:block absolute top-1/2 left-0 right-0 h-0.5 bg-linear-to-r from-pink-600/0 via-pink-600/50 to-pink-600/0 -translate-y-1/2"></div>
+                    <div className="hidden lg:block absolute top-1/2 left-0 right-0 h-0.5 bg-linear-to-r from-blue-600/0 via-blue-600/50 to-blue-600/0 -translate-y-1/2"></div>
                     
                     <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
                         {steps.map((step, index) => (
                             <motion.div
                                 key={index}
-                                className="relative bg-slate-950/50 border border-slate-800 rounded-2xl p-8 hover:border-pink-600/50 transition-all group"
+                                className="relative bg-slate-950/50 border border-slate-800 rounded-2xl p-8 hover:border-blue-600/50 transition-all group"
                                 initial={{ y: 80, opacity: 0 }}
                                 whileInView={{ y: 0, opacity: 1 }}
                                 viewport={{ once: true }}
                                 transition={{ delay: index * 0.15, type: "spring", stiffness: 280, damping: 70 }}
                             >
                                 {/* Step number badge */}
-                                <div className="absolute -top-4 left-1/2 -translate-x-1/2 size-12 bg-pink-600 rounded-full flex items-center justify-center text-white font-bold shadow-lg shadow-pink-900/50">
+                                <div className="absolute -top-4 left-1/2 -translate-x-1/2 size-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold shadow-lg shadow-blue-900/50">
                                     {step.number}
                                 </div>
 
@@ -96,7 +96,7 @@ export default function HowItWorksSection() {
                                 </div>
 
                                 {/* Content */}
-                                <h3 className="text-xl font-bold text-white mb-3 text-center group-hover:text-pink-400 transition-colors">
+                                <h3 className="text-xl font-bold text-white mb-3 text-center group-hover:text-blue-400 transition-colors">
                                     {step.title}
                                 </h3>
                                 <p className="text-slate-400 text-center leading-relaxed text-sm">
@@ -105,7 +105,7 @@ export default function HowItWorksSection() {
 
                                 {/* Check icon */}
                                 <div className="mt-6 flex justify-center">
-                                    <CheckCircle2 className="size-6 text-pink-500" />
+                                    <CheckCircle2 className="size-6 text-blue-500" />
                                 </div>
                             </motion.div>
                         ))}
@@ -123,7 +123,7 @@ export default function HowItWorksSection() {
                     <p className="text-slate-400 mb-6">
                         Ready to get started? Join thousands of happy users today.
                     </p>
-                    <button className="px-8 py-3.5 bg-pink-600 hover:bg-pink-700 active:scale-95 text-white rounded-lg font-semibold transition-all shadow-lg shadow-pink-900/30">
+                    <button className="px-8 py-3.5 bg-blue-600 hover:bg-blue-700 active:scale-95 text-white rounded-lg font-semibold transition-all shadow-lg shadow-blue-900/30">
                         Start your free trial
                     </button>
                 </motion.div>

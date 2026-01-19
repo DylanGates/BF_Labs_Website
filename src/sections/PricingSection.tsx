@@ -68,7 +68,7 @@ export default function PricingSection() {
                     transition={{ duration: 0.6 }}
                 >
                     <motion.p 
-                        className="text-pink-500 font-semibold mb-3"
+                        className="text-blue-500 font-semibold mb-3"
                         initial={{ y: 20, opacity: 0 }}
                         whileInView={{ y: 0, opacity: 1 }}
                         viewport={{ once: true }}
@@ -109,7 +109,7 @@ export default function PricingSection() {
                             onClick={() => setBillingPeriod('monthly')}
                             className={`px-6 py-2 rounded-md text-sm font-medium transition-all ${
                                 billingPeriod === 'monthly'
-                                    ? 'bg-pink-600 text-white'
+                                    ? 'bg-blue-600 text-white'
                                     : 'text-slate-400 hover:text-white'
                             }`}
                         >
@@ -119,7 +119,7 @@ export default function PricingSection() {
                             onClick={() => setBillingPeriod('annual')}
                             className={`px-6 py-2 rounded-md text-sm font-medium transition-all ${
                                 billingPeriod === 'annual'
-                                    ? 'bg-pink-600 text-white'
+                                    ? 'bg-blue-600 text-white'
                                     : 'text-slate-400 hover:text-white'
                             }`}
                         >
@@ -134,8 +134,8 @@ export default function PricingSection() {
                         <motion.div
                             key={plan.name}
                             className={`relative bg-slate-950/50 border ${
-                                plan.badge ? 'border-pink-600' : 'border-slate-800'
-                            } rounded-2xl p-8 hover:border-pink-600/50 transition-colors`}
+                                plan.badge ? 'border-blue-600' : 'border-slate-800'
+                            } rounded-2xl p-8 hover:border-blue-600/50 transition-colors`}
                             initial={{ y: 80, opacity: 0 }}
                             whileInView={{ y: 0, opacity: 1 }}
                             viewport={{ once: true }}
@@ -143,14 +143,14 @@ export default function PricingSection() {
                         >
                             {plan.badge && (
                                 <div className="absolute -top-3 left-1/2 -translate-x-1/2">
-                                    <span className="px-4 py-1 bg-pink-600 text-white text-xs font-semibold rounded-full">
+                                    <span className="px-4 py-1 bg-blue-600 text-white text-xs font-semibold rounded-full">
                                         {plan.badge}
                                     </span>
                                 </div>
                             )}
 
                             <div className="mb-6">
-                                <h3 className="text-pink-500 font-semibold text-lg mb-4">{plan.name}</h3>
+                                <h3 className="text-blue-500 font-semibold text-lg mb-4">{plan.name}</h3>
                                 <div className="flex items-baseline gap-1 mb-2">
                                     <span className="text-5xl font-bold text-white">
                                         ${billingPeriod === 'monthly' ? plan.monthlyPrice : plan.annualPrice}
@@ -161,10 +161,10 @@ export default function PricingSection() {
                             </div>
 
                             <div className="space-y-3 mb-8">
-                                <button className="w-full py-3 bg-pink-600 hover:bg-pink-700 text-white rounded-lg font-semibold transition-colors">
+                                <button className="w-full py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-semibold transition-colors">
                                     Get started
                                 </button>
-                                <button className="w-full py-3 border border-slate-700 hover:border-pink-600 text-slate-300 hover:text-white rounded-lg font-semibold transition-colors">
+                                <button className="w-full py-3 border border-slate-700 hover:border-blue-600 text-slate-300 hover:text-white rounded-lg font-semibold transition-colors">
                                     Chat to sales
                                 </button>
                             </div>
@@ -179,7 +179,7 @@ export default function PricingSection() {
                                             ) : (
                                                 <>
                                                     {feature.included ? (
-                                                        <Check className="size-5 text-pink-500 shrink-0 mt-0.5" />
+                                                        <Check className="size-5 text-blue-500 shrink-0 mt-0.5" />
                                                     ) : (
                                                         <Minus className="size-5 text-slate-600 shrink-0 mt-0.5" />
                                                     )}

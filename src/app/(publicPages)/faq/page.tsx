@@ -91,7 +91,7 @@ export default function FAQPage() {
                     {faqs.map((faq, index) => (
                         <motion.div
                             key={index}
-                            className="border border-slate-800 rounded-xl overflow-hidden bg-slate-950/30 backdrop-blur-sm hover:border-pink-600/50 transition-colors"
+                            className="border border-slate-800 rounded-xl overflow-hidden bg-slate-950/30 backdrop-blur-sm hover:border-blue-600/50 transition-colors"
                             initial={{ y: 30, opacity: 0 }}
                             animate={{ y: 0, opacity: 1 }}
                             transition={{ delay: 0.3 + index * 0.05, duration: 0.4 }}
@@ -100,11 +100,11 @@ export default function FAQPage() {
                                 onClick={() => setOpenFaq(openFaq === index ? null : index)}
                                 className="w-full px-6 py-5 flex items-center justify-between text-left hover:bg-slate-900/30 transition-colors group"
                             >
-                                <span className="font-medium text-white pr-4 group-hover:text-pink-400 transition-colors">
+                                <span className="font-medium text-white pr-4 group-hover:text-blue-400 transition-colors">
                                     {faq.question}
                                 </span>
-                                <div className={`size-6 rounded-full border border-slate-600 flex items-center justify-center shrink-0 transition-all group-hover:border-pink-600 ${
-                                    openFaq === index ? 'bg-pink-600 border-pink-600' : ''
+                                <div className={`size-6 rounded-full border border-slate-600 flex items-center justify-center shrink-0 transition-all group-hover:border-blue-600 ${
+                                    openFaq === index ? 'bg-blue-600 border-blue-600' : ''
                                 }`}>
                                     <ChevronDown className={`size-4 text-slate-400 transition-transform ${
                                         openFaq === index ? 'rotate-180 text-white' : ''
@@ -131,7 +131,7 @@ export default function FAQPage() {
                 transition={{ delay: 0.8, duration: 0.5 }}
             >
                 <div className="flex justify-center mb-6 -space-x-2">
-                    <div className="size-14 rounded-full bg-linear-to-br from-pink-400 to-pink-600 border-2 border-slate-950 flex items-center justify-center">
+                    <div className="size-14 rounded-full bg-linear-to-br from-blue-400 to-blue-600 border-2 border-slate-950 flex items-center justify-center">
                         <svg className="size-7 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                         </svg>
@@ -153,7 +153,7 @@ export default function FAQPage() {
                 </p>
                 <Link 
                     href="/" 
-                    className="inline-block px-8 py-3.5 bg-pink-600 hover:bg-pink-700 active:scale-95 text-white rounded-lg font-semibold transition-all shadow-lg shadow-pink-900/30"
+                    className="inline-block px-8 py-3.5 bg-blue-600 hover:bg-blue-700 active:scale-95 text-white rounded-lg font-semibold transition-all shadow-lg shadow-blue-900/30"
                 >
                     Get in touch
                 </Link>

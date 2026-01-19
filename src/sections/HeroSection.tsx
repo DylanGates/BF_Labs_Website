@@ -2,6 +2,7 @@
 import { CheckIcon, ChevronRightIcon, VideoIcon } from "lucide-react";
 import TiltedImage from "@/components/TiltImage";
 import { motion } from "motion/react";
+import Plasma from "@/components/ui/Plasma";
 
 export default function HeroSection() {
     const specialFeatures = [
@@ -12,14 +13,25 @@ export default function HeroSection() {
 
     return (
         <div className="relative flex flex-col items-center justify-center px-4 md:px-16 lg:px-24 xl:px-32">
-            <div className="absolute top-30 -z-10 left-1/4 size-72 bg-pink-600 blur-[300px]"></div>
-            <motion.a href="https://prebuiltui.com?utm_source=pixels" className="group flex items-center gap-2 rounded-full p-1 pr-3 mt-44 text-pink-100 bg-pink-200/15"
+            {/* Plasma Background */}
+            <div className="absolute inset-0 -z-10 w-full h-[800px] top-0">
+                <Plasma 
+                    color="#3b82f6"
+                    speed={0.6}
+                    direction="forward"
+                    scale={1.1}
+                    opacity={0.3}
+                    mouseInteractive={true}
+                />
+            </div>
+            
+            <motion.a href="https://prebuiltui.com?utm_source=pixels" className="group flex items-center gap-2 rounded-full p-1 pr-3 mt-44 text-blue-100 bg-blue-200/15"
                 initial={{ y: -20, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: 0.2, type: "spring", stiffness: 320, damping: 70, mass: 1 }}
             >
-                <span className="bg-pink-800 text-white text-xs px-3.5 py-1 rounded-full">
+                <span className="bg-blue-800 text-white text-xs px-3.5 py-1 rounded-full">
                     NEW
                 </span>
                 <p className="flex items-center gap-1">
@@ -42,17 +54,17 @@ export default function HeroSection() {
                 viewport={{ once: true }}
                 transition={{ delay: 0.2, type: "spring", stiffness: 320, damping: 70, mass: 1 }}
             >
-                No complexity. No noise. Just clean, reliable automation to boost your team’s efficiency.</motion.p>
+                No complexity. No noise. Just clean, reliable automation to boost your team's efficiency.</motion.p>
             <motion.div className="flex items-center gap-4 mt-8"
                 initial={{ y: 50, opacity: 0 }}
                 whileInView={{ y: 0, opacity: 1 }}
                 viewport={{ once: true }}
                 transition={{ type: "spring", stiffness: 320, damping: 70, mass: 1 }}
             >
-                <button className="bg-pink-600 hover:bg-pink-700 text-white rounded-full px-7 h-11">
+                <button className="bg-blue-600 hover:bg-blue-700 text-white rounded-full px-7 h-11">
                     Get started
                 </button>
-                <button className="flex items-center gap-2 border border-pink-900 hover:bg-pink-950/50 transition rounded-full px-6 h-11">
+                <button className="flex items-center gap-2 border border-blue-900 hover:bg-blue-950/50 transition rounded-full px-6 h-11">
                     <VideoIcon strokeWidth={1} />
                     <span>Watch demo</span>
                 </button>
@@ -66,7 +78,7 @@ export default function HeroSection() {
                         viewport={{ once: true }}
                         transition={{ delay: index * 0.2, duration: 0.3 }}
                     >
-                        <CheckIcon className="size-5 text-pink-600" />
+                        <CheckIcon className="size-5 text-blue-600" />
                         <span className="text-slate-400">{feature}</span>
                     </motion.p>
                 ))}

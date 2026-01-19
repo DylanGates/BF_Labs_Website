@@ -46,8 +46,8 @@ export default function ProductDeepDiveSection() {
     return (
         <div id="product" className="px-4 md:px-16 lg:px-24 xl:px-32 py-20 md:py-32 relative overflow-hidden">
             {/* Background decoration */}
-            <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-pink-500/10 rounded-full blur-[150px]"></div>
-            <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-pink-600/10 rounded-full blur-[200px]"></div>
+            <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-blue-500/10 rounded-full blur-[150px]"></div>
+            <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[200px]"></div>
 
             <div className="max-w-7xl mx-auto relative z-10">
                 {/* Header */}
@@ -59,7 +59,7 @@ export default function ProductDeepDiveSection() {
                     transition={{ duration: 0.6 }}
                 >
                     <motion.p 
-                        className="text-pink-500 font-semibold mb-3"
+                        className="text-blue-500 font-semibold mb-3"
                         initial={{ y: 20, opacity: 0 }}
                         whileInView={{ y: 0, opacity: 1 }}
                         viewport={{ once: true }}
@@ -98,9 +98,9 @@ export default function ProductDeepDiveSection() {
                     <div className="relative bg-slate-950/50 border border-slate-800 rounded-3xl p-4 backdrop-blur-sm">
                         <div className="aspect-video bg-linear-to-br from-slate-900 to-slate-950 rounded-2xl flex items-center justify-center overflow-hidden relative">
                             {/* Placeholder for product screenshot */}
-                            <div className="absolute inset-0 bg-linear-to-br from-pink-500/20 to-purple-500/20"></div>
+                            <div className="absolute inset-0 bg-linear-to-br from-blue-500/20 to-purple-500/20"></div>
                             <div className="relative z-10 text-center p-8">
-                                <div className="size-20 mx-auto mb-4 bg-pink-600 rounded-2xl flex items-center justify-center">
+                                <div className="size-20 mx-auto mb-4 bg-blue-600 rounded-2xl flex items-center justify-center">
                                     <Zap className="size-10 text-white" />
                                 </div>
                                 <p className="text-slate-400 text-sm">Product Preview</p>
@@ -115,19 +115,19 @@ export default function ProductDeepDiveSection() {
                     {features.map((feature, index) => (
                         <motion.div
                             key={index}
-                            className="bg-slate-950/50 border border-slate-800 rounded-2xl p-8 hover:border-pink-600/50 transition-all group"
+                            className="bg-slate-950/50 border border-slate-800 rounded-2xl p-8 hover:border-blue-600/50 transition-all group"
                             initial={{ y: 60, opacity: 0 }}
                             whileInView={{ y: 0, opacity: 1 }}
                             viewport={{ once: true }}
                             transition={{ delay: index * 0.1, type: "spring", stiffness: 280, damping: 70 }}
                         >
                             {/* Icon */}
-                            <div className="size-14 bg-pink-600/10 border border-pink-600/20 rounded-xl flex items-center justify-center text-pink-500 mb-6 group-hover:bg-pink-600/20 transition-colors">
+                            <div className="size-14 bg-blue-600/10 border border-blue-600/20 rounded-xl flex items-center justify-center text-blue-500 mb-6 group-hover:bg-blue-600/20 transition-colors">
                                 {feature.icon}
                             </div>
 
                             {/* Title */}
-                            <h3 className="text-xl font-bold text-white mb-3 group-hover:text-pink-400 transition-colors">
+                            <h3 className="text-xl font-bold text-white mb-3 group-hover:text-blue-400 transition-colors">
                                 {feature.title}
                             </h3>
 
@@ -137,9 +137,9 @@ export default function ProductDeepDiveSection() {
                             </p>
 
                             {/* Stat */}
-                            <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-pink-950/30 border border-pink-900/30 rounded-full">
-                                <div className="size-2 bg-pink-500 rounded-full animate-pulse"></div>
-                                <span className="text-pink-400 text-xs font-semibold">{feature.stat}</span>
+                            <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-blue-950/30 border border-blue-900/30 rounded-full">
+                                <div className="size-2 bg-blue-500 rounded-full animate-pulse"></div>
+                                <span className="text-blue-400 text-xs font-semibold">{feature.stat}</span>
                             </div>
                         </motion.div>
                     ))}
@@ -160,10 +160,10 @@ export default function ProductDeepDiveSection() {
                         Book a personalized demo with our team and discover how our platform can transform your workflow.
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                        <button className="px-8 py-3.5 bg-pink-600 hover:bg-pink-700 active:scale-95 text-white rounded-lg font-semibold transition-all shadow-lg shadow-pink-900/30">
+                        <button className="px-8 py-3.5 bg-blue-600 hover:bg-blue-700 active:scale-95 text-white rounded-lg font-semibold transition-all shadow-lg shadow-blue-900/30">
                             Schedule a demo
                         </button>
-                        <button className="px-8 py-3.5 border-2 border-slate-700 hover:border-pink-600 text-slate-300 hover:text-white rounded-lg font-semibold transition-all">
+                        <button className="px-8 py-3.5 border-2 border-slate-700 hover:border-blue-600 text-slate-300 hover:text-white rounded-lg font-semibold transition-all">
                             Watch video tour
                         </button>
                     </div>

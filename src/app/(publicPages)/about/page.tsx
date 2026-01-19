@@ -120,10 +120,10 @@ export default function AboutPage() {
                         animate={{ y: 0, opacity: 1 }}
                         transition={{ delay: 0.3, duration: 0.5 }}
                     >
-                        <button className="px-6 py-2.5 border border-slate-700 hover:border-pink-600 text-slate-300 hover:text-white rounded-lg font-medium transition-colors">
+                        <button className="px-6 py-2.5 border border-slate-700 hover:border-blue-600 text-slate-300 hover:text-white rounded-lg font-medium transition-colors">
                             Read our principles
                         </button>
-                        <button className="px-6 py-2.5 bg-pink-600 hover:bg-pink-700 text-white rounded-lg font-medium transition-colors">
+                        <button className="px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium transition-colors">
                             We're hiring
                         </button>
                     </motion.div>
@@ -133,7 +133,7 @@ export default function AboutPage() {
                     {teamMembers.map((member, index) => (
                         <motion.div
                             key={member.name}
-                            className="group relative bg-slate-950/50 border border-slate-800 rounded-2xl overflow-hidden hover:border-pink-600/50 transition-all"
+                            className="group relative bg-slate-950/50 border border-slate-800 rounded-2xl overflow-hidden hover:border-blue-600/50 transition-all"
                             initial={{ y: 80, opacity: 0 }}
                             animate={{ y: 0, opacity: 1 }}
                             transition={{ delay: 0.4 + index * 0.1, type: "spring", stiffness: 280, damping: 70 }}
@@ -150,18 +150,18 @@ export default function AboutPage() {
                                 {/* Member info overlay */}
                                 <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
                                     <h3 className="text-xl font-bold mb-1">{member.name}</h3>
-                                    <p className="text-pink-400 text-sm font-medium mb-2">{member.role}</p>
+                                    <p className="text-blue-400 text-sm font-medium mb-2">{member.role}</p>
                                     <p className="text-slate-300 text-sm mb-4">{member.description}</p>
                                     
                                     {/* Social links */}
                                     <div className="flex gap-3">
-                                        <a href={member.socials.twitter} className="size-8 flex items-center justify-center bg-white/10 hover:bg-pink-600 rounded-lg backdrop-blur-sm transition-colors">
+                                        <a href={member.socials.twitter} className="size-8 flex items-center justify-center bg-white/10 hover:bg-blue-600 rounded-lg backdrop-blur-sm transition-colors">
                                             <Twitter className="size-4" />
                                         </a>
-                                        <a href={member.socials.linkedin} className="size-8 flex items-center justify-center bg-white/10 hover:bg-pink-600 rounded-lg backdrop-blur-sm transition-colors">
+                                        <a href={member.socials.linkedin} className="size-8 flex items-center justify-center bg-white/10 hover:bg-blue-600 rounded-lg backdrop-blur-sm transition-colors">
                                             <Linkedin className="size-4" />
                                         </a>
-                                        <a href={member.socials.website} className="size-8 flex items-center justify-center bg-white/10 hover:bg-pink-600 rounded-lg backdrop-blur-sm transition-colors">
+                                        <a href={member.socials.website} className="size-8 flex items-center justify-center bg-white/10 hover:bg-blue-600 rounded-lg backdrop-blur-sm transition-colors">
                                             <Globe className="size-4" />
                                         </a>
                                     </div>
@@ -192,7 +192,7 @@ export default function AboutPage() {
                     {reviews.map((review, index) => (
                         <motion.div
                             key={index}
-                            className="bg-slate-950/50 border border-slate-800 rounded-2xl p-8 hover:border-pink-600/50 transition-colors"
+                            className="bg-slate-950/50 border border-slate-800 rounded-2xl p-8 hover:border-blue-600/50 transition-colors"
                             initial={{ y: 60, opacity: 0 }}
                             whileInView={{ y: 0, opacity: 1 }}
                             viewport={{ once: true }}

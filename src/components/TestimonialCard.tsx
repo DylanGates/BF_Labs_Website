@@ -5,7 +5,7 @@ import Image from "next/image";
 
 export default function TestimonialCard({ testimonial, index }: TestimonialCardProps) {
     return (
-        <motion.div className="p-4 rounded-lg mx-4 w-72 shrink-0 bg-pink-950/30 border border-pink-950"
+        <motion.div className="p-4 rounded-lg mx-4 w-72 shrink-0 bg-blue-950/30 border border-blue-950"
             initial={{ y: 150, opacity: 0 }}
             whileInView={{ y: 0, opacity: 1 }}
             viewport={{ once: true }}
